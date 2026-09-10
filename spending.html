@@ -1,145 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Where to Spend Bitcoin - Bridge 2 Bitcoin</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        :root {
-            --orange: #f7931a;
-            --dark: #1a1a1a;
-            --light: #ffffff;
-            --gray: #666666;
-        }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
-            line-height: 1.6;
-            color: var(--dark);
-            background: var(--light);
-        }
-        
-        header {
-            background: var(--dark);
-            padding: 1rem 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        
-        nav a {
-            color: var(--light);
-            text-decoration: none;
-            margin-left: 1.5rem;
-            transition: color 0.3s;
-        }
-        
-        nav a:hover {
-            color: var(--orange);
-        }
-        
-        .section {
-            padding: 4rem 2rem;
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-        
-        h1 {
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-            text-align: center;
-        }
-        
-        .subtitle {
-            text-align: center;
-            color: var(--gray);
-            font-size: 1.1rem;
-            margin-bottom: 2rem;
-        }
-        
-        .map-card {
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-            background: #f5f5f5;
-        }
-        
-        .map-card iframe {
-            width: 100%;
-            height: 600px;
-            border: none;
-            display: block;
-        }
-        
-        .map-note {
-            margin-top: 1.5rem;
-            text-align: center;
-            color: var(--gray);
-            font-size: 0.95rem;
-        }
-        
-        footer {
-            background: var(--dark);
-            color: var(--gray);
-            text-align: center;
-            padding: 2rem;
-            margin-top: 4rem;
-        }
-        
-        footer a {
-            color: var(--orange);
-            text-decoration: none;
-        }
-        
-        .social-links {
-            display: flex;
-            justify-content: center;
-            gap: 1rem;
-            margin-top: 1rem;
-        }
-        
-        @media (max-width: 600px) {
-            .map-card iframe {
-                height: 450px;
-            }
-        }
-    </style>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find businesses in the UK and Ireland where you can spend Bitcoin using Lightning.">
+  <meta property="og:title" content="Where to spend Bitcoin — Bridge 2 Bitcoin"><meta property="og:image" content="https://bridge2bitcoin.com/logo.png">
+  <title>Where to spend Bitcoin — Bridge 2 Bitcoin</title><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
 </head>
 <body>
-    <header>
-        <a href="index.html"><img src="logo.png" alt="Bridge 2 Bitcoin" style="height:50px; background:transparent;"></a>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="contact.html">Contact</a>
-            <a href="downloads.html">Downloads</a>
-            <a href="spending.html">Spending</a>
-        </nav>
-    </header>
-    
-    <section class="section">
-        <h1>Where to Spend Bitcoin</h1>
-        <p class="subtitle">A live map of UK & Ireland merchants who welcome Lightning payments. Support them with your sats.</p>
-        <div class="map-card">
-            <iframe src="https://www.google.com/maps/d/embed?mid=1y3fCDIEzIaS9LSltjpT2Lr-D1lmQEj0&amp;ehbc=2E312F" loading="lazy" allowfullscreen title="Bitcoin-friendly merchants map"></iframe>
-        </div>
-        <p class="map-note">Map curated by Bridge 2 Bitcoin. Want your business listed? <a href="contact.html">Get in touch.</a></p>
-    </section>
-    
-    <footer>
-        <p>Bridge 2 Bitcoin — Growing the UK Bitcoin Economy</p>
-        <div class="social-links">
-            <a href="https://twitter.com/bridge2bitcoin" target="_blank">Twitter</a>
-            <a href="https://instagram.com/bridge2bitcoin" target="_blank">Instagram</a>
-            <a href="https://geyser.fund/project/bridge2bitcoin" target="_blank">Geyser</a>
-            <a href="https://njump.me/npub1nqt6hg6k78la4uj0c0yc44s28t8nkgaaee7rdnrr0vszlul4wwdszsfpug" target="_blank">Nostr</a>
-        </div>
-    </footer>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="nav-wrap"><a class="brand" href="index.html" aria-label="Bridge 2 Bitcoin home"><img src="logo.png" alt="Bridge 2 Bitcoin"></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button><nav class="site-nav" id="site-nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="spending.html" aria-current="page">Spend Bitcoin</a><a href="downloads.html">Resources</a><a class="nav-cta" href="contact.html">Accept Bitcoin</a></nav></div></header>
+  <main id="main">
+    <section class="page-hero"><div class="container"><p class="eyebrow">Use your sats</p><h1>Find places that accept Bitcoin.</h1><p class="lede">The circular economy only works when people use it. Find Bitcoin-friendly merchants across the UK and Ireland and support the businesses making it possible.</p></div></section>
+    <section class="section"><div class="container"><div class="map-card"><iframe src="https://www.google.com/maps/d/embed?mid=1y3fCDIEzIaS9LSltjpT2Lr-D1lmQEj0&amp;ehbc=2E312F" loading="lazy" allowfullscreen title="Map of Bitcoin-friendly merchants"></iframe></div><div class="actions"><a class="btn btn-primary" href="contact.html">Add my business</a></div><p class="microcopy">Map curated by Bridge 2 Bitcoin. Merchant details can change, so check with the business if you are making a special trip.</p></div></section>
+    <section class="band section-tight"><div class="container benefits"><div class="benefit"><div class="benefit-kicker">Spend</div><p>Use Bitcoin for ordinary goods and services rather than treating it only as something to hold.</p></div><div class="benefit"><div class="benefit-kicker">Support</div><p>Reward businesses that have taken the time to add Bitcoin as a payment option.</p></div><div class="benefit"><div class="benefit-kicker">Grow</div><p>Visible demand gives more merchants a reason to join the circular economy.</p></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid"><div class="footer-brand"><img src="logo.png" alt="Bridge 2 Bitcoin"><p>Helping businesses accept Bitcoin and helping Bitcoiners find places to spend it.</p></div><div class="footer-col"><strong>Explore</strong><a href="about.html">About</a><a href="spending.html">Spend Bitcoin</a><a href="downloads.html">Resources</a><a href="contact.html">Contact</a></div><div class="footer-col"><strong>Follow</strong><a href="https://twitter.com/bridge2bitcoin" target="_blank" rel="noopener">X / Twitter</a><a href="https://instagram.com/bridge2bitcoin" target="_blank" rel="noopener">Instagram</a><a href="https://njump.me/npub1nqt6hg6k78la4uj0c0yc44s28t8nkgaaee7rdnrr0vszlul4wwdszsfpug" target="_blank" rel="noopener">Nostr</a><a href="https://geyser.fund/project/bridge2bitcoin" target="_blank" rel="noopener">Geyser</a></div></div><div class="container footer-bottom">© 2026 Bridge 2 Bitcoin. Building the Bitcoin circular economy.</div></footer>
 </body>
 </html>
