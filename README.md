@@ -5,8 +5,10 @@ A simple, fast static website for Bridge 2 Bitcoin.
 ## Pages
 
 - **index.html** - Home page with hero, stats, features, benefits
-- **about.html** - About page with team and podcast appearances  
-- **contact.html** - Contact form using Formspree + social links
+- **about.html** - About page with team and podcast appearances
+- **spending.html** - Map of places to spend Bitcoin
+- **downloads.html** - Merchant leaflet and other resources
+- **contact.html** - Contact form and social links
 
 ## Deploy to GitHub Pages
 
@@ -39,14 +41,9 @@ To use bridge2bitcoin.com:
 2. Enter your custom domain under "Custom domain"
 3. Create an A record pointing to GitHub's IPs, or a CNAME to your username.github.io
 
-## Formspree
+## Contact form
 
-The contact form uses [Formspree](https://formspree.io) for free email submissions. 
-
-To set up:
-1. Sign up at formspree.io
-2. Create a new form
-3. Replace `https://formspree.io/f/xpwzgvqa` in contact.html with your form's URL
+The contact page includes a form and the same social links as the footer. The form is already connected in `contact.html`.
 
 ## Tech
 
